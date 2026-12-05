@@ -2,8 +2,8 @@ name: 刷步数
 
 on:
   schedule:
-    - cron: '54 1 * * *'
-    - cron: '54 1 * * *'
+    - cron: '4 1 * * *'
+    - cron: '4 1 * * *'
   workflow_dispatch:
 
 jobs:
